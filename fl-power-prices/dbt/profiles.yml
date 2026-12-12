@@ -1,0 +1,6 @@
+﻿fl_power:
+  target: dev
+  outputs:
+    dev:
+      type: duckdb
+      path: ../fl_power.duckdb

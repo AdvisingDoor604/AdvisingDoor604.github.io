@@ -1,0 +1,9 @@
+﻿name: fl_power
+version: "1.0"
+profile: fl_power
+model-paths: ["models"]
+test-paths: ["tests"]
+models:
+  fl_power:
+    staging: {+materialized: view}
+    marts: {+materialized: table}

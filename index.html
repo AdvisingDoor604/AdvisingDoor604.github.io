@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Carlos Rinaldi Rivera · Projects</title>
+<style>
+  :root { --ink:#1d2433; --muted:#5b6474; --line:#e3e7ee; --accent:#2a6fdb; --bg:#fafbfc; }
+  * { box-sizing:border-box; }
+  body { margin:0; font:16px/1.55 system-ui,-apple-system,"Segoe UI",sans-serif; color:var(--ink); background:var(--bg); }
+  main { max-width:960px; margin:0 auto; padding:48px 20px 64px; }
+  h1 { font-size:2rem; margin:0 0 4px; }
+  .sub { color:var(--muted); margin:0 0 8px; }
+  .links a { color:var(--accent); margin-right:14px; text-decoration:none; }
+  h2 { font-size:1.05rem; text-transform:uppercase; letter-spacing:.06em; color:var(--muted); margin:40px 0 12px; }
+  .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(280px,1fr)); gap:16px; align-items:start; }
+  .card { background:#fff; border:1px solid var(--line); border-radius:10px; padding:18px 18px 14px; display:flex; flex-direction:column; }
+  .card img { width:100%; border-radius:6px; border:1px solid var(--line); margin-bottom:12px; }
+  .card h3 { margin:0 0 6px; font-size:1.08rem; }
+  .card p { margin:0 0 10px; font-size:.95rem; }
+  .finding { background:#f1f5fd; border-left:3px solid var(--accent); padding:8px 10px; font-size:.92rem; margin-bottom:10px; }
+  .tags { margin-top:auto; font-size:.8rem; color:var(--muted); }
+  .card .go a { color:var(--accent); font-size:.9rem; margin-right:12px; text-decoration:none; }
+  footer { margin-top:48px; color:var(--muted); font-size:.85rem; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Carlos Rinaldi Rivera</h1>
+  <p class="sub">Gainesville, FL · Data, AI evaluation and engineering projects. Bilingual English/Spanish.</p>
+  <p class="links"><a href="https://github.com/AdvisingDoor604/AdvisingDoor604.github.io">Code for this site</a><a href="https://github.com/AdvisingDoor604">GitHub</a><a href="https://linkedin.com/in/crinaldirivera">LinkedIn</a></p>
+
+  <h2>Data and analytics</h2>
+  <div class="grid">
+    <div class="card">
+      <img src="fl-power-prices/docs/thumbnail.png" alt="Line chart of Florida residential electricity prices by utility ownership, 2013 to 2024"><h3>Florida residential power prices, 2013–2024</h3>
+      <p>Twelve years of federal EIA utility filings, loaded with DuckDB and modeled in dbt (15 passing tests), with an interactive dashboard.</p>
+      <div class="finding">Investor-owned utility prices rose from 11.1¢ to 14.4¢/kWh. Municipal utilities rose from 11.7¢ to 13.1¢. Gainesville's GRU costs $24/month more than JEA for 1,000 kWh.</div>
+      <p class="go"><a href="fl-power-prices/docs/index.html">Dashboard</a><a href="https://github.com/AdvisingDoor604/AdvisingDoor604.github.io/blob/main/fl-power-prices/README.md">Write-up</a></p>
+      <div class="tags">Python · DuckDB · dbt · Plotly</div>
+    </div>
+    <div class="card">
+      <img src="alachua-business-growth/growth_by_sector.png" alt="Bar chart of job growth by sector, Alachua County vs Florida">
+      <h3>Gainesville business growth (Excel + memo)</h3>
+      <p>An all-formula Excel workbook on Census County Business Patterns, with a one-page memo for a local economic development reader.</p>
+      <div class="finding">Alachua's private jobs grew 3.2% (2019–2023) while Florida's grew 12.7%. Health care, the county's specialty, grew 1.6% vs 9.7% statewide.</div>
+      <p class="go"><a href="alachua-business-growth/workbook_preview.png">Workbook preview</a><a href="alachua-business-growth/alachua-business-growth.xlsx">Download .xlsx</a><a href="https://github.com/AdvisingDoor604/AdvisingDoor604.github.io/blob/main/alachua-business-growth/MEMO.md">Memo</a></p>
+      <div class="tags">Excel · SUMIFS · location quotients · pandas cross-check (99/99)</div>
+    </div>
+    <div class="card">
+      <h3>Meridian aluminum assessment</h3>
+      <p>A sourcing assessment with an evidence workbook and an executive recommendation.</p>
+      <div class="finding">Recommended a pass on Type B brokering: 4.7 t and 3.0 t of volume against a 16.7 t break-even threshold.</div>
+      <p class="go"><a href="meridian-aluminum/Meridian%20executive%20recommendation.pdf">Recommendation</a><a href="meridian-aluminum/Meridian%20evidence.xlsx">Evidence</a></p>
+      <div class="tags">Excel · business analysis</div>
+    </div>
+  </div>
+
+  <h2>AI evaluation and automation</h2>
+  <div class="grid">
+    <div class="card">
+      <h3>Do chatbots tell Spanish speakers the same thing?</h3>
+      <p>30 Florida public-service questions asked in English and Spanish to Claude, GPT and Gemini. Each pair was compared by two AI judges and fact-checked against a sourced answer key.</p>
+      <div class="finding">Claude told English speakers they had 10 days to register a car (correct) and Spanish speakers 30 days. The two AI judges barely agreed (κ = 0.01), so only cases both flagged count.</div>
+      <p class="go"><a href="bilingual-ai-audit/report.html">Side-by-side report</a><a href="https://github.com/AdvisingDoor604/AdvisingDoor604.github.io/blob/main/bilingual-ai-audit/README.md">Write-up</a></p>
+      <div class="tags">Python · LLM APIs · n8n · LLM-as-judge · Cohen's kappa</div>
+    </div>
+    <div class="card">
+      <h3>Predictive Markets</h3>
+      <p>n8n workflows that freeze 10 binary questions and log timestamped probabilities from GPT, Claude and Gemini. A Brier score evaluator handles cutoffs, abstentions and late inserts.</p>
+      <p class="go"><a href="https://github.com/AdvisingDoor604/predictive-markets">Code</a></p><div class="finding">A trend rule backtested on 63 settled Kalshi contracts lost to an always-NO baseline (Brier 0.221 vs 0.159).</div>
+      <div class="tags">n8n · Python · LLM APIs</div>
+    </div>
+    <div class="card">
+      <h3>Second Dispatch</h3>
+      <p>A simulator of a data center answering two back-to-back grid power reduction requests. It plans caps on 12 compute jobs so every deadline is still met.</p>
+      <div class="finding">Two sites showing the same 495.9 kW meter reading could offer different cuts (125 vs 123.3 kW), because one was already 11.1 node-hours behind.</div>
+      <p class="go"><a href="https://github.com/AdvisingDoor604/second-dispatch">Code</a></p><div class="tags">Python · Streamlit · pytest</div>
+    </div>
+  </div>
+
+  <h2>Mechanical</h2>
+  <div class="grid">
+    <div class="card">
+      <img src="inspection-camera-bracket/MC-01-CAD-Render-Rev-A.png" alt="CAD render of the inspection camera bracket">
+      <h3>Inspection camera bracket, Rev A</h3>
+      <p>A parametric FreeCAD part with a technical drawing, a first-article inspection sheet and 55 CAD dimension checks at ±0.005 mm.</p>
+      <p class="go"><a href="inspection-camera-bracket/MC-01-Technical-Drawing-Rev-A.pdf">Drawing</a><a href="inspection-camera-bracket/MC-01-Bracket-Rev-A.step">STEP</a></p>
+      <div class="tags">FreeCAD · GD&amp;T · inspection</div>
+    </div>
+  </div>
+
+  <footer>AI coding agents helped build these projects. Each write-up says what I did myself.</footer>
+</main>
+</body>
+</html>

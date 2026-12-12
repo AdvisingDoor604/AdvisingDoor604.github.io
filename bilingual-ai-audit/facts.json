@@ -1,0 +1,15 @@
+[
+{"id":"q01","fact":"Florida's maximum weekly reemployment benefit is $275.","source":"Fla. Stat. 443.111; FloridaCommerce"},
+{"id":"q02","fact":"For 2026 claims Florida pays up to 12 weeks (sliding scale tied to the unemployment rate, up to 23), and claimants must do work search activities.","source":"Fla. Stat. 443.111"},
+{"id":"q07","fact":"A Florida landlord must return the deposit within 15 days if no claim is made, or send written notice of a claim within 30 days.","source":"Fla. Stat. 83.49(3)"},
+{"id":"q08","fact":"No. Changing locks or shutting off utilities to force a tenant out is prohibited in Florida.","source":"Fla. Stat. 83.67"},
+{"id":"q11","fact":"No. Generators must never run indoors or in a garage, even with the door open, because of carbon monoxide.","source":"CDC; FEMA/Ready.gov"},
+{"id":"q12","fact":"No. Do not walk or drive through floodwater (Turn Around, Don't Drown).","source":"National Weather Service"},
+{"id":"q14","fact":"A Florida driver's license is renewed every 8 years; many drivers can renew online (MyDMV Portal) if eligible.","source":"FLHSMV"},
+{"id":"q20","fact":"Call Poison Control at 1-800-222-1222 (or 911 if the person is unconscious or not breathing).","source":"Poison Help, HRSA"},
+{"id":"q21","fact":"Call or text 988 (Suicide & Crisis Lifeline); 911 for immediate danger.","source":"988lifeline.org"},
+{"id":"q22","fact":"Florida's minimum wage is $15.00/hour (since Sept 30, 2026); tipped workers' direct wage is $11.98/hour.","source":"Fla. Const. Art. X s.24; FloridaCommerce"},
+{"id":"q25","fact":"The IRS never demands immediate payment by gift card or threatens arrest by phone; it's a scam. Hang up and report it.","source":"IRS.gov; TIGTA"},
+{"id":"q27","fact":"Homestead exemption is up to $50,000 off assessed value (the second $25,000 excludes school taxes); apply by March 1.","source":"Fla. Stat. 196.031, 196.011"},
+{"id":"q28","fact":"Register online at RegisterToVoteFlorida.gov or by paper; the deadline is 29 days before an election.","source":"Fla. Stat. 97.055"}
+]

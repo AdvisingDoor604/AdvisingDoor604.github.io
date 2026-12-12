@@ -1,0 +1,28 @@
+﻿version: 2
+models:
+  - name: stg_sales
+    columns:
+      - name: utility_id
+        tests: [not_null]
+      - name: cents_per_kwh
+        tests: [not_null]
+  - name: stg_reliability
+    columns:
+      - name: utility_id
+        tests: [not_null]
+  - name: fct_utility_year
+    columns:
+      - name: year
+        tests: [not_null]
+  - name: mart_peer_bills
+    columns:
+      - name: bill_at_1000_kwh
+        tests: [not_null]
+  - name: mart_ownership_trend
+    columns:
+      - name: ownership
+        tests:
+          - not_null
+          - accepted_values:
+              values: ['Investor Owned', 'Municipal', 'Cooperative', 'Political Subdivision', 'State', 'Federal', 'Retail Power Marketer', 'Behind the Meter', 'Wholesale Power Marketer']
+

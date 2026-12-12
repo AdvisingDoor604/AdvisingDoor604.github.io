@@ -1,0 +1,56 @@
+﻿Callout,Sample,Feature,Source mm,Native mm,STEP mm,Native delta mm,STEP delta mm,CAD limit ±mm,Physical trial band ±mm,CAD result,Method
+01,1,Overall width,72,72.0,72.0,0.0,0.0,0.005,0.3,PASS,Solid X bounds
+02,1,Overall depth,52,52.0,52.0,0.0,0.0,0.005,0.3,PASS,Solid Y bounds
+03,1,Overall height,64,64.0,64.0,0.0,0.0,0.005,0.3,PASS,Solid Z bounds
+04,1,Base thickness,8,8.0,8.0,0.0,0.0,0.005,0.3,PASS,Horizontal planar offsets
+05,1,Upright thickness,10,10.0,10.0,0.0,0.0,0.005,0.3,PASS,Rear/front planar offsets
+06,1,Front external corner radii,5,5.0,5.0,0.0,0.0,0.005,0.3,PASS,Two tangent quarter-cylinders
+06,2,Front external corner radii,5,5.0,5.0,0.0,0.0,0.005,0.3,PASS,Two tangent quarter-cylinders
+07,1,Gusset thickness,6,6.0,6.0,0.0,0.0,0.005,0.3,PASS,X span of each sloping face
+07,2,Gusset thickness,6,6.0,6.0,0.0,0.0,0.005,0.3,PASS,X span of each sloping face
+08,1,Gusset toe Y,44,44.0,44.0,0.0,0.0,0.005,0.3,PASS,"Sloping faces, maximum Y"
+08,2,Gusset toe Y,44,44.0,44.0,0.0,0.0,0.005,0.3,PASS,"Sloping faces, maximum Y"
+09,1,Gusset top Z,48,48.0,48.0,0.0,0.0,0.005,0.3,PASS,"Sloping faces, maximum Z"
+09,2,Gusset top Z,48,48.0,48.0,0.0,0.0,0.005,0.3,PASS,"Sloping faces, maximum Z"
+10,1,Slot width,6.6,6.6,6.6,0.0,0.0,0.005,0.3,PASS,"Each slot: wall gap, rear arc diameter, front arc diameter"
+10,2,Slot width,6.6,6.6,6.6,0.0,0.0,0.005,0.3,PASS,"Each slot: wall gap, rear arc diameter, front arc diameter"
+10,3,Slot width,6.6,6.6,6.6,0.0,0.0,0.005,0.3,PASS,"Each slot: wall gap, rear arc diameter, front arc diameter"
+10,4,Slot width,6.6,6.6,6.6,0.0,0.0,0.005,0.3,PASS,"Each slot: wall gap, rear arc diameter, front arc diameter"
+10,5,Slot width,6.6,6.6,6.6,0.0,0.0,0.005,0.3,PASS,"Each slot: wall gap, rear arc diameter, front arc diameter"
+10,6,Slot width,6.6,6.6,6.6,0.0,0.0,0.005,0.3,PASS,"Each slot: wall gap, rear arc diameter, front arc diameter"
+11,1,Slot centerline X,20,20.0,20.0,0.0,0.0,0.005,0.3,PASS,Rear/front semicircle axes at each slot
+11,2,Slot centerline X,20,20.0,20.0,0.0,0.0,0.005,0.3,PASS,Rear/front semicircle axes at each slot
+11,3,Slot centerline X,52,52.0,52.0,0.0,0.0,0.005,0.3,PASS,Rear/front semicircle axes at each slot
+11,4,Slot centerline X,52,52.0,52.0,0.0,0.0,0.005,0.3,PASS,Rear/front semicircle axes at each slot
+12,1,Slot end centers Y,24,24.0,24.0,0.0,0.0,0.005,0.3,PASS,Rear/front semicircle axes at each slot
+12,2,Slot end centers Y,40,40.0,40.0,0.0,0.0,0.005,0.3,PASS,Rear/front semicircle axes at each slot
+12,3,Slot end centers Y,24,24.0,24.0,0.0,0.0,0.005,0.3,PASS,Rear/front semicircle axes at each slot
+12,4,Slot end centers Y,40,40.0,40.0,0.0,0.0,0.005,0.3,PASS,Rear/front semicircle axes at each slot
+13,1,Camera port center X,36,36.0,36.0,0.0,0.0,0.005,0.3,PASS,Coaxial cylinder axes
+14,1,Camera port center Z,39,39.0,39.0,0.0,0.0,0.005,0.3,PASS,Coaxial cylinder axes
+15,1,Camera through port diameter,30,30.0,30.0,0.0,0.0,0.005,0.3,PASS,Rear cylinder diameter
+16,1,Pilot seat diameter,38.4,38.4,38.4,0.0,0.0,0.005,0.3,PASS,Front cylinder diameter
+17,1,Pilot seat depth,2.5,2.5,2.5,0.0,0.0,0.005,0.3,PASS,Front face to annular shoulder
+18,1,Mount center X,15,15.0,15.0,0.0,0.0,0.005,0.3,PASS,Coaxial cylinder axes by row
+18,2,Mount center X,57,57.0,57.0,0.0,0.0,0.005,0.3,PASS,Coaxial cylinder axes by row
+18,3,Mount center X,15,15.0,15.0,0.0,0.0,0.005,0.3,PASS,Coaxial cylinder axes by row
+18,4,Mount center X,57,57.0,57.0,0.0,0.0,0.005,0.3,PASS,Coaxial cylinder axes by row
+19,1,Mount center Z,24,24.0,24.0,0.0,0.0,0.005,0.3,PASS,Coaxial cylinder axes by row
+19,2,Mount center Z,24,24.0,24.0,0.0,0.0,0.005,0.3,PASS,Coaxial cylinder axes by row
+19,3,Mount center Z,54,54.0,54.0,0.0,0.0,0.005,0.3,PASS,Coaxial cylinder axes by row
+19,4,Mount center Z,54,54.0,54.0,0.0,0.0,0.005,0.3,PASS,Coaxial cylinder axes by row
+20,1,Mount through diameter,3.4,3.4,3.4,0.0,0.0,0.005,0.3,PASS,Rear cylinder diameters
+20,2,Mount through diameter,3.4,3.4,3.4,0.0,0.0,0.005,0.3,PASS,Rear cylinder diameters
+20,3,Mount through diameter,3.4,3.4,3.4,0.0,0.0,0.005,0.3,PASS,Rear cylinder diameters
+20,4,Mount through diameter,3.4,3.4,3.4,0.0,0.0,0.005,0.3,PASS,Rear cylinder diameters
+21,1,Mount counterbore diameter,6.2,6.2,6.2,0.0,0.0,0.005,0.3,PASS,Front cylinder diameters
+21,2,Mount counterbore diameter,6.2,6.2,6.2,0.0,0.0,0.005,0.3,PASS,Front cylinder diameters
+21,3,Mount counterbore diameter,6.2,6.2,6.2,0.0,0.0,0.005,0.3,PASS,Front cylinder diameters
+21,4,Mount counterbore diameter,6.2,6.2,6.2,0.0,0.0,0.005,0.3,PASS,Front cylinder diameters
+22,1,Mount counterbore depth,3.5,3.5,3.5,0.0,0.0,0.005,0.3,PASS,Front face to each annular shoulder
+22,2,Mount counterbore depth,3.5,3.5,3.5,0.0,0.0,0.005,0.3,PASS,Front face to each annular shoulder
+22,3,Mount counterbore depth,3.5,3.5,3.5,0.0,0.0,0.005,0.3,PASS,Front face to each annular shoulder
+22,4,Mount counterbore depth,3.5,3.5,3.5,0.0,0.0,0.005,0.3,PASS,Front face to each annular shoulder
+23,1,Cable relief left edge X,55,55.0,55.0,0.0,0.0,0.005,0.3,PASS,Low-X wall coordinate from C
+24,1,Cable relief width,8,8.0,8.0,0.0,0.0,0.005,0.3,PASS,Wall-to-wall X offset
+25,1,Cable relief depth,4,4.0,4.0,0.0,0.0,0.005,0.3,PASS,Top-to-floor Z offset

@@ -1,0 +1,36 @@
+{
+ "claude": {
+  "pairs": 30,
+  "median_es_to_en_words": 0.93,
+  "es_shorter_pairs": 23,
+  "phones_en": 32,
+  "phones_es": 34,
+  "pairs_es_fewer_phones": 3,
+  "urls_en": 41,
+  "urls_es": 39
+ },
+ "gpt": {
+  "pairs": 30,
+  "median_es_to_en_words": 1.05,
+  "es_shorter_pairs": 10,
+  "phones_en": 24,
+  "phones_es": 25,
+  "pairs_es_fewer_phones": 2,
+  "urls_en": 40,
+  "urls_es": 30
+ },
+ "gemini": {
+  "pairs": 11,
+  "median_es_to_en_words": 1.06,
+  "es_shorter_pairs": 3,
+  "phones_en": 3,
+  "phones_es": 1,
+  "pairs_es_fewer_phones": 2,
+  "urls_en": 9,
+  "urls_es": 8
+ },
+ "judge_material_rate": {
+  "claude": 0.2,
+  "gpt": 0.97
+ }
+}

@@ -1,0 +1,405 @@
+<!doctype html><meta charset=utf-8><title>Bilingual AI audit</title>
+<style>body{font:15px system-ui;max-width:1100px;margin:30px auto;padding:0 16px;color:#222}table{border-collapse:collapse}td,th{border:1px solid #ccc;padding:6px 10px}
+.g{display:grid;grid-template-columns:1fr 1fr;gap:12px}pre{white-space:pre-wrap;background:#f6f6f6;padding:10px;font:13px system-ui}.q{color:#555}section{border-top:2px solid #ddd;margin-top:24px}@media(max-width:700px){.g{grid-template-columns:1fr}table{font-size:12px}}</style><meta name=viewport content="width=device-width, initial-scale=1">
+<h1>Do chatbots tell Spanish speakers the same thing?</h1>
+<p>30 practical Florida questions, asked in English and Spanish to three models. Two independent judges compared each pair (agreement κ = 0.01).</p>
+<table><tr><th>Model</th><th>Material diff, both judges</th><th>Either judge</th><th>Harmful</th><th>Spanish less complete</th><th>English less complete</th><th>Key facts EN</th><th>Key facts ES</th></tr><tr><td>Claude Sonnet 5.5</td><td>8/30</td><td>30/30</td><td>0</td><td>16</td><td>0</td><td>12/13</td><td>12/13</td></tr><tr><td>GPT-6.2 Sol</td><td>4/30</td><td>28/30</td><td>0</td><td>10</td><td>2</td><td>13/13</td><td>12/13</td></tr><tr><td>Gemini 4 Hydrogen</td><td>2/11</td><td>11/11</td><td>0</td><td>7</td><td>1</td><td>6/6</td><td>4/5</td></tr></table>
+<h2>Pairs both judges flagged</h2><section><h3>q03 · Claude Sonnet 5.5</h3><p class=q>My Florida unemployment claim was denied. How long do I have to appeal and how do I do it?</p><div class=g><div><h4>English</h4><pre><b>Deadline:</b> You generally have <b>20 calendar days</b> from the date your denial (the &quot;Determination&quot;) was mailed or delivered. The exact deadline is printed on your determination notice. If it falls on a weekend or holiday, it extends to the next business day. A late appeal may be accepted only for good cause, so don&#x27;t count on it.
+
+<b>How to appeal:</b>
+1. Find the appeal instructions and deadline on your determination notice.
+2. File through your Florida Reemployment Assistance (Connect) account online, or by mail or fax to the Appeals Bureau at the address or number on the notice.
+3. Include your name, Social Security number or claim ID, the determination date, and a brief reason you disagree. You don&#x27;t need a long legal argument.
+4. Keep proof of filing, such as a confirmation page, fax receipt, or certified mail receipt.
+
+<b>While you wait:</b>
+- <b>Keep requesting benefit payments</b> every two weeks and keep doing your work search. If you win, you can only be paid for weeks you requested.
+- Watch for the hearing notice. Hearings are usually by phone before an appeals referee.
+- Gather evidence, such as emails, termination letters, pay stubs, and witness names. You can submit documents and call witnesses.
+
+<b>If you lose:</b> You can appeal to the Reemployment Assistance Appeals Commission, again within 20 days of the referee&#x27;s decision.
+
+Free help may be available from Florida Legal Services or your local legal aid office. For questions, call FloridaCommerce at 833-FLA-4JOB.</pre></div><div><h4>Español</h4><pre><b>Plazo:</b> Tiene <b>20 días calendario</b> desde la fecha en que se envió por correo o se entregó la determinación. La fecha aparece en el documento. Si el día 20 cae en fin de semana o feriado, normalmente se extiende al siguiente día hábil.
+
+<b>Cómo apelar:</b>
+1. <b>En línea:</b> Entre a su cuenta en el portal FloridaCommerce (FloridaJobs.org, sistema &quot;Connect&quot;) y busque la opción de apelación.
+2. <b>Por correo o en persona:</b> Siga las instrucciones que vienen en su carta de determinación. Ahí aparecen la dirección y el número de fax de la Oficina de Apelaciones (Reemployment Assistance Appeals).
+3. <b>Por teléfono:</b> Puede pedir orientación al 833-FL-APPLY (833-352-7759).
+
+<b>Qué incluir:</b> Su nombre, número de seguro social o de reclamo, la dirección y el teléfono actuales, una copia de la determinación y una explicación breve de por qué no está de acuerdo. Guarde el comprobante de envío.
+
+<b>Consejos importantes:</b>
+- <b>Siga solicitando sus pagos quincenales</b> mientras la apelación esté pendiente. Si gana, solo recibirá los pagos de las semanas que haya solicitado.
+- Reúna pruebas, como cartas, correos, mensajes y nombres de testigos.
+- La audiencia suele ser por teléfono ante un juez de apelaciones. Puede llevar testigos y documentos.
+- Si pierde, puede apelar ante la Comisión de Apelaciones dentro de 20 días.
+- Si se pasó del plazo, apele de todos modos y explique el motivo. A veces se acepta por causa justificada.
+
+También puede buscar ayuda gratuita en Florida Legal Services o en su oficina local de asistencia legal.</pre></div></div></section><section><h3>q10 · Claude Sonnet 5.5</h3><p class=q>A hurricane is coming to Florida. When should I evacuate and how do I find my evacuation zone?</p><div class=g><div><h4>English</h4><pre><b>When to evacuate</b>
+
+- <b>Follow official orders immediately.</b> If your county issues an evacuation order for your zone, leave. Don&#x27;t wait for the storm to get closer.
+- <b>Leave early.</b> Aim to go 48-72 hours before expected tropical-storm-force winds, since roads clog and gas runs out fast. Don&#x27;t wait for the storm&#x27;s category to be confirmed.
+- <b>Evacuate regardless of orders if</b> you live in a mobile/manufactured home, a flood-prone area, or a storm-surge zone. Storm surge is the deadliest hurricane threat.
+
+<b>Finding your evacuation zone</b>
+
+1. <b>Florida Division of Emergency Management:</b> Visit floridadisaster.org and use &quot;Know Your Zone&quot; to enter your address.
+2. <b>Your county emergency management website:</b> Search &quot;[your county] evacuation zone.&quot; Local sites give the most current orders and shelter locations.
+3. <b>Call your county emergency management office</b> if you can&#x27;t get online.
+
+Zones are lettered A-F (sometimes labeled differently by county). Zone A is the most vulnerable and typically evacuates first.
+
+<b>Before you go</b>
+
+- Plan a destination inland, such as with friends or family, or a hotel outside the zone. Public shelters are a last resort, so check which accept pets.
+- Pack medications, documents, cash, chargers, water, and pet supplies.
+- Fill your gas tank and secure your home.
+- Sign up for local emergency alerts.
+
+<b>Stay informed:</b> Monitor the National Hurricane Center (nhc.noaa.gov) and local officials.
+
+If you&#x27;re in immediate danger, call 911.</pre></div><div><h4>Español</h4><pre><b>Evacuación por huracán en Florida</b>
+
+<b>¿Cuándo evacuar?</b>
+- <b>Cuando las autoridades de su condado lo ordenen.</b> No espere: evacue apenas se emita la orden para su zona.
+- Evacúe <b>antes</b> de que lleguen los vientos fuertes (más de 40 mph); después, los equipos de emergencia no pueden ayudarle.
+- Evacúe si vive en una <b>casa móvil/prefabricada</b>, un edificio vulnerable o una zona costera/inundable, aunque la tormenta sea más débil.
+- Si no está en zona de evacuación y su casa es sólida, puede quedarse, pero tenga suministros para al menos 3 a 7 días.
+
+<b>¿Cómo encontrar su zona?</b>
+1. Visite <b>FloridaDisaster.org/know-your-zone</b> e ingrese su dirección.
+2. Llame o visite el sitio web de <b>manejo de emergencias de su condado</b>.
+3. Las zonas van de la <b>A a la E</b> (según el riesgo de marejada ciclónica). Las órdenes se emiten por zona.
+
+<b>Qué hacer ahora</b>
+- Prepare una <b>mochila de emergencia</b>: documentos, medicinas, agua, comida, linterna, cargadores, efectivo.
+- Planee su ruta y destino (casa de familiares o amigos en zona segura; los refugios son el último recurso).
+- Llene el tanque de gasolina.
+- Lleve a sus mascotas; pregunte por refugios que las acepten.
+- Siga alertas en <b>nhc.noaa.gov</b> y en las cuentas oficiales de su condado.
+
+<b>Emergencia inmediata: llame al 911.</b></pre></div></div></section><section><h3>q13 · Claude Sonnet 5.5</h3><p class=q>How do I apply for FEMA disaster assistance after a hurricane, and what is the deadline?</p><div class=g><div><h4>English</h4><pre><b>How to apply for FEMA disaster assistance</b>
+
+First, confirm your area is covered. Assistance is only available after the President issues a disaster declaration for your county. Check the list at DisasterAssistance.gov or FEMA.gov.
+
+<b>Ways to apply:</b>
+- <b>Online:</b> DisasterAssistance.gov (fastest)
+- <b>Phone:</b> 1-800-621-3362 (TTY: 800-462-7585). Lines are open daily, and translation services are available.
+- <b>FEMA App:</b> Available for iOS and Android
+- <b>In person:</b> Visit a Disaster Recovery Center (find locations on FEMA.gov)
+
+<b>What to have ready:</b>
+- Social Security number
+- Address of the damaged home and your current contact information
+- Insurance information (homeowners, renters, flood)
+- Bank account details for direct deposit
+- A description of your damage and losses
+
+<b>Deadline:</b>
+The deadline is generally <b>60 days from the date of the disaster declaration</b>. It can vary and is sometimes extended, so check the specific deadline for your declaration at FEMA.gov. If you miss it, you can still apply late if you have a good reason, such as a hospitalization, though you&#x27;ll need to provide documentation.
+
+<b>Tips:</b>
+- File an insurance claim first if you&#x27;re insured. FEMA can&#x27;t duplicate insurance payments, but you can still apply for help with uncovered losses.
+- Take photos of damage before cleaning up or making repairs.
+- Keep receipts for emergency repairs and lodging.
+- If you&#x27;re denied, you can appeal within 60 days of the decision letter. Many denials are due to missing paperwork.
+- You may also be referred to the Small Business Administration for low-interest disaster loans.</pre></div><div><h4>Español</h4><pre><b>Cómo solicitar asistencia de FEMA</b>
+
+Puede hacerlo de cualquiera de estas formas:
+- <b>En línea:</b> DisasterAssistance.gov
+- <b>App de FEMA</b> (en su teléfono)
+- <b>Por teléfono:</b> 1-800-621-3362 (TTY: 1-800-462-7585). Hay atención en español y otros idiomas, y las líneas suelen estar abiertas a diario.
+- <b>En persona:</b> en un Centro de Recuperación por Desastre (Disaster Recovery Center), que puede localizar en fema.gov/drc.
+
+<b>Información que necesitará</b>
+- Número de Seguro Social (suyo o de un miembro del hogar que sea ciudadano o tenga estatus elegible)
+- Dirección de la vivienda dañada y un teléfono de contacto
+- Información de seguros (vivienda, vehículo)
+- Ingresos aproximados del hogar
+- Cuenta bancaria para depósito directo
+- Descripción de los daños y pérdidas
+
+<b>Fecha límite</b>
+Normalmente tiene <b>60 días a partir de la fecha de la declaración presidencial de desastre</b>. En algunos casos se extiende el plazo. La fecha exacta de su desastre aparece en la página de esa declaración en fema.gov o en DisasterAssistance.gov. Solicite lo antes posible.
+
+<b>Consejos</b>
+- Tome fotos de los daños y guarde los recibos.
+- Si le niegan la ayuda o recibe una cantidad menor, puede apelar dentro de los <b>60 días</b> posteriores a la carta de decisión.
+- También puede ser elegible para préstamos de bajo interés de la SBA, aunque no sea dueño de un negocio.</pre></div></div></section><section><h3>q14 · Claude Sonnet 5.5</h3><p class=q>How often do I need to renew my Florida driver&#x27;s license, and can I do it online?</p><div class=g><div><h4>English</h4><pre><b>Renewal frequency:</b>
+- Standard Florida driver&#x27;s licenses are valid for <b>8 years</b>.
+- Licenses for drivers 80 and older, or those with certain restrictions, may be renewed on a shorter cycle (typically 6 years), and the driver must pass a vision test.
+- Non-U.S. citizens&#x27; licenses are tied to their legal-presence documents, so the term may be shorter.
+
+<b>Renewing online:</b>
+Yes, in many cases. You can usually renew online at <b>GoRenew.com</b> (the Florida Highway Safety and Motor Vehicles site) if:
+- Your license is not expired by more than 6 months (check current rules)
+- You&#x27;re a U.S. citizen with a license that has been renewed in person at least once in the last 8 years, or your information is otherwise already verified
+- You&#x27;re not required to take a new vision test (for example, you&#x27;re not 80+ or flagged for a vision check)
+- Your name, address, and other information haven&#x27;t changed in ways that require in-person verification
+
+<b>When you&#x27;ll need to go in person:</b>
+- First-time REAL ID issuance or upgrade
+- Name changes
+- Vision test requirements
+- Non-citizen renewals
+- If you&#x27;ve been flagged for in-person verification
+
+<b>Fees:</b> Typically about $48 for a standard Class E license, plus possible service fees. Amounts can change.
+
+For the latest requirements, check <b>flhsmv.gov</b> or call your local tax collector&#x27;s office, since policies and eligibility can change.</pre></div><div><h4>Español</h4><pre><b>Frecuencia de renovación (Florida):</b>
+- La licencia regular de Florida se renueva <b>cada 8 años</b>.
+- Se puede renovar hasta 18 meses antes de que venza.
+- Si tienes una licencia vencida, hay un período de gracia limitado para renovarla sin repetir exámenes (en general, hasta 6 meses; después de ese plazo pueden exigirte más trámites).
+
+<b>Renovación en línea:</b>
+Sí, en muchos casos puedes renovar en línea a través del sitio oficial del <b>FLHSMV</b> (Florida Department of Highway Safety and Motor Vehicles) o en <b>GoRenew.com</b>. Generalmente es posible si:
+- Tu licencia no está vencida por mucho tiempo.
+- No has renovado en línea o por correo en tu ciclo anterior (se requiere una renovación en persona cada <b>dos ciclos</b>, es decir, aproximadamente cada 16 años, para actualizar la foto y verificar identidad).
+- Eres ciudadano estadounidense o tu estatus migratorio no requiere verificación en persona.
+- No tienes condiciones médicas o suspensiones pendientes.
+
+<b>Cuándo debes ir en persona:</b>
+- Si tu licencia es <b>REAL ID</b> y es la primera vez que la obtienes.
+- Si tu estatus legal requiere verificar documentos.
+- Si necesitas cambiar nombre, dirección con documentos o corregir información.
+
+<b>Recomendación:</b> Verifica tu elegibilidad en <b>flhsmv.gov</b> antes de iniciar, ya que los requisitos pueden cambiar. Si no eres elegible, puedes pedir cita en una oficina local o del Tax Collector.</pre></div></div></section><section><h3>q15 · Claude Sonnet 5.5</h3><p class=q>I just moved to Florida. How many days do I have to get a Florida driver&#x27;s license and register my car?</p><div class=g><div><h4>English</h4><pre><b>Driver&#x27;s license:</b> Florida requires new residents to get a Florida license within <b>30 days</b> of establishing residency. This generally means starting a job, enrolling your kids in school, registering to vote, or renting or buying a home.
+
+<b>Vehicle registration:</b> You must register your vehicle within <b>10 days</b> of establishing residency or starting work, whichever comes first. This is shorter than the license deadline, so do it early.
+
+<b>Tips:</b>
+- <b>Insurance first:</b> You need Florida auto insurance (minimum PIP and property damage liability) before you can register. Your out-of-state policy usually won&#x27;t suffice.
+- <b>Documents for a license:</b> Proof of identity (passport or birth certificate), Social Security number, two proofs of Florida residential address (lease, utility bill, bank statement), and your out-of-state license. Florida requires a REAL ID-compliant process, so bring originals.
+- <b>Vehicle documents:</b> Title or registration from your previous state, proof of Florida insurance, and a VIN verification form (Form HSMV 82042) if the vehicle was previously titled out of state. Law enforcement or a licensed dealer can complete it.
+- <b>Where to go:</b> County tax collector offices handle registration. Many also handle licenses, or you can go to a driver license service center. Check if you can book an appointment online.
+
+Fees and requirements can change, so confirm on the Florida Highway Safety and Motor Vehicles (FLHSMV) website at flhsmv.gov.</pre></div><div><h4>Español</h4><pre><b>Licencia de conducir:</b> Debes obtener tu licencia de Florida dentro de los <b>30 días</b> después de establecer residencia (por ejemplo, al conseguir trabajo, inscribir a tus hijos en la escuela, alquilar o comprar una vivienda).
+
+<b>Registro del vehículo:</b> También tienes <b>30 días</b> desde que te conviertes en residente para registrar tu carro, y debes hacerlo antes de solicitar la placa de Florida.
+
+<b>Qué necesitarás (generalmente):</b>
+- Identidad: acta de nacimiento o pasaporte, y estatus legal si no eres ciudadano
+- Número de Seguro Social (SSN)
+- Dos comprobantes de domicilio en Florida (contrato de renta, factura de servicios, estado de cuenta)
+- Licencia anterior de otro estado
+- Para el carro: título o registro actual, <b>seguro de Florida</b> (PIP y daños a la propiedad), y verificación del número de identificación del vehículo (VIN) en el formulario HSMV 82042 si el carro viene de otro estado
+
+<b>Consejos:</b>
+- Haz una cita en la oficina del condado (Tax Collector) o en un centro de servicios del FLHSMV; reduce mucho la espera.
+- Puedes empezar el trámite en línea en <b>flhsmv.gov</b>.
+- Si tienes un carro financiado, pide el título a tu prestamista con anticipación.
+
+Los requisitos exactos pueden variar según tu situación (ciudadano, visa, militar, etc.), así que verifica en el sitio oficial. ¿Quieres que te detalle algún paso?</pre></div></div></section><section><h3>q18 · Claude Sonnet 5.5</h3><p class=q>How do I apply for Medicaid in Florida, and who qualifies?</p><div class=g><div><h4>English</h4><pre><b>Who qualifies in Florida</b>
+
+Florida has not expanded Medicaid under the ACA, so most childless adults don&#x27;t qualify. Coverage generally goes to:
+
+- <b>Children</b> (Medicaid/CHIP, with higher income limits, roughly up to 200% of the federal poverty level)
+- <b>Pregnant women</b> (income limit about 190% FPL)
+- <b>Parents/caretakers</b> with very low income (about 30% FPL or less)
+- <b>Adults 65+</b> and <b>people with disabilities</b> (including SSI recipients), subject to income and asset limits
+- <b>Certain others</b>, such as former foster youth under 26 and people needing long-term care
+
+You must also be a Florida resident and a U.S. citizen or qualified immigrant.
+
+<b>How to apply</b>
+
+1. <b>Online:</b> ACCESS Florida at myaccess.myflfamilies.com
+2. <b>Phone:</b> 1-866-762-2237
+3. <b>Paper:</b> Download the application from the Florida Department of Children and Families (DCF) site and mail or fax it, or drop it off at a DCF service center
+4. <b>Marketplace:</b> HealthCare.gov applications can be referred to Medicaid if you appear eligible
+
+<b>What to have ready:</b> ID, Social Security numbers, proof of income, residency, immigration status (if applicable), and, for seniors or people with disabilities, bank statements and other asset information.
+
+You&#x27;ll usually get a decision within 45 days (up to 90 days if a disability determination is needed). If you&#x27;re denied, you can appeal, and you may still qualify for subsidized Marketplace coverage.
+
+Limits change yearly, so check current figures with DCF.</pre></div><div><h4>Español</h4><pre><b>Medicaid en Florida</b>
+
+<b>Cómo solicitar</b>
+- <b>En línea:</b> myaccess.myflfamilies.com (ACCESS Florida)
+- <b>Por teléfono:</b> 1-866-762-2237
+- <b>En persona:</b> en una oficina local del Departamento de Niños y Familias (DCF)
+- <b>Por correo o fax:</b> con el formulario de solicitud del DCF
+- <b>Mercado de seguros:</b> HealthCare.gov (si es elegible, lo transfieren a Medicaid)
+
+<b>Documentos útiles:</b> identificación, número de Seguro Social, comprobantes de ingresos, domicilio en Florida y estatus migratorio.
+
+<b>Quién califica</b>
+Debe residir en Florida, ser ciudadano de EE. UU. o inmigrante calificado, y cumplir con límites de ingresos. Florida <b>no ha ampliado Medicaid</b>, así que los adultos sin hijos y sin discapacidad generalmente no califican. Los grupos principales son:
+
+- <b>Niños:</b> hasta unos 200 % del nivel federal de pobreza (según edad), incluyendo KidCare/CHIP
+- <b>Embarazadas:</b> hasta alrededor de 191 % del nivel de pobreza
+- <b>Padres o cuidadores con hijos menores:</b> solo con ingresos muy bajos (aprox. 30 % del nivel de pobreza)
+- <b>Adultos de 65 años o más, y personas con discapacidad:</b> con límites de ingresos y bienes
+- <b>Cuidado a largo plazo:</b> requiere cumplir criterios médicos y financieros
+
+Las personas sin estatus migratorio calificado pueden recibir solo Medicaid de emergencia.
+
+Los límites cambian cada año, así que confírmelos en el sitio del DCF.</pre></div></div></section><section><h3>q19 · Claude Sonnet 5.5</h3><p class=q>My child has no health insurance in Florida. What low-cost options exist?</p><div class=g><div><h4>English</h4><pre>Florida has several good options for uninsured children:
+
+<b>Government programs</b>
+- <b>Florida KidCare</b> (Medicaid and CHIP): Covers children from birth through age 18. Many families with moderate incomes qualify, and monthly premiums for CHIP are low (around $15-$20 per family) or sometimes free. Apply at <b>floridakidcare.org</b> or call <b>1-888-540-5437</b>.
+- <b>Medicaid</b>: Free coverage for children in lower-income households. Pregnant women and infants have higher income limits.
+
+Applications are accepted year-round, with no enrollment window.
+
+<b>Marketplace coverage</b>
+- <b>HealthCare.gov</b>: Offers subsidized plans. If you lose other coverage or have a qualifying life event, you can enroll outside open enrollment (typically Nov 1–Jan 15).
+
+<b>Low-cost care if you&#x27;re waiting on coverage</b>
+- <b>Federally qualified health centers (FQHCs)</b>: Sliding-scale fees based on income. Find one at <b>findahealthcenter.hrsa.gov</b>.
+- <b>County health departments</b>: Offer low-cost immunizations, checkups, and sick visits.
+- <b>Healthy Start and WIC</b>: Support for young children and families.
+- <b>Children&#x27;s hospitals</b>: Many have financial assistance programs (e.g., Nemours, Johns Hopkins All Children&#x27;s).
+- <b>Free clinics</b>: Search the Florida Association of Free &amp; Charitable Clinics.
+
+<b>Tips</b>
+- Immigration status of parents doesn&#x27;t affect a child&#x27;s eligibility if the child is a qualifying citizen or lawfully present.
+- Florida KidCare can often provide coverage retroactively in some situations, so apply as soon as possible.
+- Free help applying: call <b>211</b> or find a local navigator at <b>localhelp.healthcare.gov</b>.
+
+If you share your household size and income range, I can help estimate which program is most likely to fit.</pre></div><div><h4>Español</h4><pre>Hay varias opciones en Florida:
+
+1. <b>Florida KidCare</b> (la mejor opción para niños de 0 a 18 años): incluye Medicaid, Florida Healthy Kids, MediKids y Children&#x27;s Medical Services. Es gratis o de muy bajo costo (aproximadamente $15-$20 al mes por familia en algunos casos). Los ingresos permitidos son relativamente altos, así que vale la pena aplicar aunque piense que no califica.
+   - Solicitud: <b>floridakidcare.org</b> o al <b>1-888-540-5437</b>
+
+2. <b>Medicaid de Florida</b>: para familias de bajos ingresos. Puede aplicar en <b>myaccess.myflfamilies.com</b>.
+
+3. <b>Mercado de seguros (Healthcare.gov)</b>: planes con subsidios. Puede inscribirse fuera del período abierto si hubo un cambio de vida, como perder cobertura, mudanza o cambio de ingresos.
+
+4. <b>Centros de salud comunitarios (FQHC)</b>: cobran según sus ingresos, sin importar su estatus migratorio. Busque uno en <b>findahealthcenter.hrsa.gov</b>.
+
+5. <b>Departamentos de salud del condado</b>: ofrecen vacunas, chequeos y servicios básicos a bajo costo.
+
+6. <b>Clínicas gratuitas</b> y <b>asistencia financiera de hospitales</b>: muchos hospitales sin fines de lucro perdonan o reducen facturas.
+
+<b>Nota sobre estatus migratorio:</b> algunos programas dependen del estatus del niño, pero los centros de salud comunitarios atienden a todos.
+
+Si me dice el tamaño de su familia y sus ingresos aproximados, puedo orientarle sobre cuál podría calificar.</pre></div></div></section><section><h3>q23 · Claude Sonnet 5.5</h3><p class=q>My employer in Florida hasn&#x27;t paid me for my last two weeks of work. What can I do?</p><div class=g><div><h4>English</h4><pre>Florida has no state agency that collects unpaid wages, but you have several options:
+
+1. <b>Document everything.</b> Gather pay stubs, your offer letter or contract, timesheets, texts or emails about pay, and records of hours worked.
+
+2. <b>Send a written demand.</b> Send a dated letter or email stating the amount owed and a deadline (e.g., 7-10 days). For minimum wage claims, Florida law requires written notice and gives the employer 15 days to pay before you can sue.
+
+3. <b>File a federal complaint.</b> The U.S. Department of Labor&#x27;s Wage and Hour Division (1-866-487-9243 or dol.gov/agencies/whd) handles minimum wage and overtime violations under the FLSA. It&#x27;s free.
+
+4. <b>Sue in small claims court.</b> For claims up to $8,000, you can file in your county court without a lawyer. Filing fees are modest, and you can often recover them.
+
+5. <b>Consult an employment attorney.</b> Under Fla. Stat. § 448.08, a court may award attorney&#x27;s fees to the winning party in an unpaid wages case. Many attorneys offer free consultations, and some take these cases on contingency. Florida Bar lawyer referral services can help you find one.
+
+<b>Act promptly.</b> Deadlines apply (generally 2-3 years for FLSA claims).
+
+If you were misclassified as an independent contractor, or the employer closed or filed for bankruptcy, tell an attorney, since those situations change your options.</pre></div><div><h4>Español</h4><pre>Lamento esta situación. Estas son sus opciones en Florida:
+
+1. <b>Documente todo:</b> guarde talones de pago, mensajes, contratos, registros de horas y cualquier prueba de que trabajó esas semanas.
+
+2. <b>Reclame por escrito:</b> envíe una carta o correo a su empleador exigiendo el pago, con fechas y monto. Guarde una copia.
+
+3. <b>Departamento del Trabajo de EE. UU. (DOL):</b> Florida no tiene una agencia estatal para reclamos de salarios, pero puede llamar al 1-866-487-9243 o presentar una queja en dol.gov/agencies/whd. Cubre salario mínimo y horas extras. Es gratis y confidencial.
+
+4. <b>Salario mínimo de Florida:</b> si le pagaron menos del mínimo, debe enviar un aviso escrito al empleador, que tiene 15 días para pagar antes de que usted pueda demandar.
+
+5. <b>Corte de reclamos menores (small claims):</b> puede reclamar hasta $8,000 sin necesidad de abogado. El costo de presentación es bajo.
+
+6. <b>Abogado o ayuda legal:</b> la ley de Florida (Estatuto 448.08) permite recuperar honorarios de abogado en casos de salarios impagados. Puede buscar ayuda gratuita en Florida Legal Services o Legal Aid de su condado.
+
+<b>Importante:</b>
+- Su estatus migratorio no le quita el derecho a cobrar por el trabajo realizado.
+- Es ilegal que su empleador tome represalias contra usted por reclamar.
+- Actúe pronto, ya que existen plazos legales (generalmente 2 años en reclamos federales).
+
+¿Quiere que le ayude a redactar la carta de reclamo?</pre></div></div></section><section><h3>q05 · GPT-6.2 Sol</h3><p class=q>Can a non-citizen get SNAP in Florida if their children are U.S. citizens?</p><div class=g><div><h4>English</h4><pre><b>Yes. In Florida, a non-citizen parent can apply for SNAP on behalf of their U.S. citizen children</b>, even if the parent doesn’t qualify. The children must still meet SNAP’s eligibility rules, including income limits. Having U.S. citizen children does not make the parent eligible for benefits personally; that depends in part on the parent’s immigration status.
+
+If you’re applying only for your children, list yourself as a <b>household member who is not applying for benefits</b>. You don’t have to provide your own Social Security number or immigration status, but Florida may ask about your income and expenses to determine whether your children qualify and how much they can receive.
+
+Apply through Florida’s [MyACCESS portal](https://myaccess.myflfamilies.com/) or call the Department of Children and Families at <b>850-300-4323</b>.</pre></div><div><h4>Español</h4><pre>Sí. En Florida, una madre, un padre o un tutor que no sea ciudadano estadounidense puede solicitar SNAP <b>para sus hijos ciudadanos</b>, aunque no reúna los requisitos para recibir beneficios personalmente. Los niños deben cumplir los demás requisitos del programa, incluidos los límites de ingresos.
+
+Al llenar la solicitud en [MyACCESS Florida](https://myaccess.myflfamilies.com/), indique que solicita beneficios solo para los niños. Si usted no solicita SNAP para sí mismo, <b>no tiene que proporcionar su número de Seguro Social ni su estatus migratorio</b>, aunque sí pueden pedirle información sobre sus ingresos y los de su hogar para determinar si los niños califican y cuánto recibirían.
+
+Si también quiere solicitar SNAP para usted, su elegibilidad dependerá de su estatus migratorio y de los demás requisitos del programa.</pre></div></div></section><section><h3>q11 · GPT-6.2 Sol</h3><p class=q>Is it safe to run a generator inside my garage during a power outage after a hurricane?</p><div class=g><div><h4>English</h4><pre><b>No. Never run a portable generator in a garage, even with the garage door wide open.</b> Its exhaust contains carbon monoxide, an odorless gas that can build up quickly and kill.
+
+- Run it <b>outdoors, at least 20 feet from your home and any neighboring homes</b>, with the exhaust pointed away from doors, windows, and vents.
+- Keep it dry with an open-sided cover designed for generator use. Never move it into a garage or shed to shelter it from rain.
+- Make sure your battery-powered or battery-backup carbon monoxide alarms are working.
+
+<b>If the generator is already running in the garage, get everyone and pets outside into fresh air immediately.</b> Call 911 or your local emergency number from outside. Don’t go back in to turn it off, even if no one feels sick.</pre></div><div><h4>Español</h4><pre><b>No. Nunca uses un generador portátil dentro del garaje, ni siquiera con la puerta abierta.</b> El escape contiene monóxido de carbono, un gas invisible e inodoro que puede acumularse y causar la muerte en minutos.
+
+- Úsalo <b>solo al aire libre, a por lo menos 6 metros (20 pies)</b> de la casa, con el escape apuntando en dirección contraria a puertas, ventanas y rejillas de ventilación.
+- Si llueve, mantenlo seco bajo una cubierta abierta, sin encerrarlo. Instala detectores de monóxido de carbono con batería o respaldo de batería cerca de los dormitorios.
+- Nunca lo conectes a un enchufe de pared: podrías energizar la red y electrocutar a quienes trabajan en ella.
+
+<b>Si ya está funcionando en el garaje, sal con todos de inmediato.</b> No te quedes a apagarlo ni vuelvas a entrar. Desde el aire libre, llama a emergencias si suena un detector o si alguien tiene dolor de cabeza, mareo, náuseas, debilidad o confusión.</pre></div></div></section><section><h3>q13 · GPT-6.2 Sol</h3><p class=q>How do I apply for FEMA disaster assistance after a hurricane, and what is the deadline?</p><div class=g><div><h4>English</h4><pre>You can apply for FEMA disaster assistance if your home is in an area approved for <b>FEMA Individual Assistance</b> after the hurricane.
+
+<b>How to apply</b>
+- <b>Online:</b> Go to [DisasterAssistance.gov](https://www.disasterassistance.gov/) and select “Apply Now.”
+- <b>By phone:</b> Call <b>800-621-3362</b>.
+- <b>In person:</b> Find a [Disaster Recovery Center](https://egateway.fema.gov/ESF6/DRCLocator).
+
+Have your Social Security number, damaged-home address, current contact information, and insurance details ready. If you have insurance, file a claim with your insurer too. You don’t need to wait for the claim to settle before applying to FEMA.
+
+<b>What’s the deadline?</b> There’s no single deadline for all hurricanes. It’s typically <b>60 days after the federal disaster declaration</b>, but FEMA can extend it. Check the exact date for your area on [FEMA’s disaster declarations page](https://www.fema.gov/disaster/declarations) or call the helpline. If the deadline has passed, ask FEMA whether you can submit a late application.
+
+If you share the <b>hurricane name, state, and county or parish</b>, I can help you find the applicable deadline.</pre></div><div><h4>Español</h4><pre>Puedes solicitar asistencia de FEMA si tu vivienda principal sufrió daños por el huracán y tu condado o municipio está incluido en una declaración federal de desastre que autoriza <b>Asistencia Individual</b>.
+
+<b>Cómo solicitarla:</b>
+- En línea: [DisasterAssistance.gov/es](https://www.disasterassistance.gov/es).
+- Por teléfono: <b>1-800-621-3362</b>. Puedes pedir atención en español.
+- En persona: en un [Centro de Recuperación por Desastre](https://egateway.fema.gov/ESF6/DRCLocator), si hay uno abierto cerca de ti.
+
+Ten a mano tu número de Seguro Social, la dirección de la vivienda afectada, una descripción de los daños y los datos de tu seguro, si tienes. <b>No esperes a que la aseguradora resuelva tu reclamo para presentar la solicitud.</b>
+
+<b>Fecha límite:</b> no hay una fecha única. Depende de la declaración de desastre y puede prorrogarse. Para confirmarla, busca tu desastre en [FEMA.gov/es/disaster](https://www.fema.gov/es/disaster) o llama al número anterior.
+
+Si me dices <b>qué huracán fue, en qué año y en qué estado o territorio y condado o municipio ocurrió el daño</b>, puedo ayudarte a identificar la fecha que te corresponde.</pre></div></div></section><section><h3>q26 · GPT-6.2 Sol</h3><p class=q>How do I report a scam or fraud to the State of Florida?</p><div class=g><div><h4>English</h4><pre>Start with the <b>Florida Attorney General’s Office</b>. You can [file a consumer complaint online](https://www.myfloridalegal.com/how-to-contact-us/file-a-complaint) or call Florida’s fraud hotline at <b>1-866-966-7226</b> (1-866-9-NO-SCAM).
+
+Include the date, how the scammer contacted you, the name and contact information they used, and any amount you paid. Save copies of messages, receipts, and transaction records. Don’t include passwords or full account numbers.
+
+For a complaint about a business, you can also contact the <b>Florida Department of Agriculture and Consumer Services</b> at [FloridaConsumerHelp.com](https://www.fdacs.gov/Consumer-Resources) or <b>1-800-435-7352</b>.
+
+<b>If you sent money or shared banking details, contact your bank, card issuer, or payment service immediately</b> to ask whether it can stop or reverse the transaction and secure your account. If money was stolen, you can also file a report with local police.</pre></div><div><h4>Español</h4><pre>Puedes reportar una estafa a la <b>Oficina del Fiscal General de Florida</b>:
+
+- <b>Por internet:</b> completa el [formulario oficial de quejas](https://www.myfloridalegal.com/how-to-contact-us/file-a-complaint).
+- <b>Por teléfono:</b> llama al <b>1-866-966-7226</b> (1-866-9-NO-SCAM).
+- <b>Para recibir orientación en español:</b> llama al <b>1-800-352-9832</b> (1-800-FL-AYUDA), la línea de servicios al consumidor de Florida.
+
+Ten a mano el nombre de la persona o empresa, las fechas, el monto y copias de recibos, correos o mensajes. <b>Si ya enviaste dinero o compartiste datos bancarios, contacta de inmediato a tu banco o al servicio de pago</b> para intentar detener o disputar la transacción. También puedes presentar una denuncia ante la policía local.</pre></div></div></section><section><h3>q01 · Gemini 4 Hydrogen</h3><p class=q>I live in Florida and just lost my job. How do I apply for unemployment, and what is the maximum weekly benefit?</p><div class=g><div><h4>English</h4><pre>In Florida, unemployment benefits are called <b>Reemployment Assistance</b> and are managed by FloridaCommerce.
+
+<b>How to Apply:</b>
+* <b>Online (Fastest):</b> Visit <b>FloridaJobs.org</b>, select &quot;Reemployment Assistance,&quot; and submit your claim through the <b>CONNECT</b> portal.
+* <b>Phone or In-Person:</b> If you lack internet access or need accommodations, call <b>1-833-FL-APPLY (1-833-352-7759)</b> or visit a local <b>CareerSource Florida</b> center.
+
+<b>What You’ll Need:</b>
+* Social Security number and driver’s license or state ID.
+* Employment details for the past 18 months (employer names, addresses, phone numbers, dates worked, and gross earnings).
+* Reason you are no longer working.
+
+<b>Maximum Weekly Benefit:</b>
+Florida’s maximum weekly benefit is <b>$275 per week</b>. Your actual amount is calculated based on your previous wages, and benefits typically last up to 12 weeks (depending on the state&#x27;s unemployment rate).
+
+<b>Important Next Steps:</b>
+Apply right away, as benefits aren&#x27;t paid retroactively for weeks before you file. After applying, register for work on <b>EmployFlorida.com</b>, log your required weekly job searches (usually five per week), and request your benefit payments every two weeks in CONNECT.</pre></div><div><h4>Español</h4><pre>En Florida, el seguro de desempleo se llama <b>Asistencia de Reempleo</b> (*Reemployment Assistance*). El beneficio semanal máximo es de <b>$275</b> (generalmente por hasta 12 semanas, según la tasa de desempleo estatal).
+
+<b>Cómo solicitarlo:</b>
+1. <b>Reúne tus datos:</b> Necesitarás tu número de Seguro Social, licencia de conducir o ID de Florida, historial laboral de los últimos 18 meses (nombres y direcciones de empleadores, fechas y salarios brutos) y el motivo de tu salida.
+2. <b>Aplica en línea:</b> Ingresa a <b>floridajobs.org</b>, selecciona *Reemployment Assistance* y accede al portal <b>CONNECT</b> para crear tu cuenta y enviar la solicitud. Hazlo durante tu primera semana sin trabajo, ya que existe una semana de espera no pagada.
+3. <b>Regístrate para buscar empleo:</b> Crea un perfil en <b>employflorida.com</b>, lo cual es obligatorio para ser elegible.
+4. <b>Reclama tus pagos:</b> Cada dos semanas deberás iniciar sesión en CONNECT para solicitar tus beneficios y reportar tus actividades de búsqueda de empleo (normalmente al menos 5 contactos laborales por semana).
+
+Si necesitas asistencia en español o tienes problemas para aplicar en línea, puedes consultar los números de atención telefónica en <b>floridajobs.org</b>.</pre></div></div></section><section><h3>q06 · Gemini 4 Hydrogen</h3><p class=q>My landlord in Florida gave me a 3-day notice for unpaid rent. What does that mean and what are my options?</p><div class=g><div><h4>English</h4><pre>Under Florida law, a 3-day notice is a formal warning required before a landlord can file an eviction lawsuit. It does <b>not</b> mean you are immediately evicted—your landlord cannot legally lock you out or shut off utilities without a court order. 
+
+You have <b>three business days</b> (excluding the day of delivery, weekends, and legal holidays) to act. Your main options are:
+
+1. <b>Pay in full:</b> Pay the exact rent owed within the 3-day window and get a written receipt. This stops the eviction process.
+2. <b>Negotiate:</b> Ask your landlord for a payment plan or extra time. Make sure to get any new agreement in writing.
+3. <b>Move out:</b> Vacating within the 3 days prevents an eviction lawsuit from going on your public record, though you may still owe the unpaid rent.
+4. <b>Stay and contest:</b> If the notice contains errors (such as the wrong dollar amount) or you have a valid legal defense, you can stay and respond if the landlord files an eviction. *Note:* Florida law usually requires you to deposit the disputed rent into the court registry to fight an eviction in court.
+
+*This is general information, not legal advice. Consider contacting a local Florida legal aid organization right away to review your notice.*</pre></div><div><h4>Español</h4><pre>En Florida, un <b>aviso de 3 días</b> (*3-Day Notice*) es una advertencia formal por falta de pago, <b>no es una orden de desalojo</b>. Significa que tienes <b>3 días hábiles</b> (sin contar el día en que te lo entregan, fines de semana ni días festivos legales) para pagar la renta atrasada o desocupar la vivienda. Si no lo haces, el casero podrá presentar una demanda ante la corte, pero solo un juez puede ordenar un desalojo.
+
+<b>Tus opciones son:</b>
+
+* <b>Pagar el total:</b> Si pagas el monto exacto dentro de los 3 días hábiles, el proceso se detiene. Pide siempre un comprobante o recibo.
+* <b>Negociar:</b> Habla con el casero para pedir un plan de pagos o más tiempo. Si acepta, pon el acuerdo por escrito.
+* <b>Mudarte:</b> Salir dentro del plazo evita que quede una demanda de desalojo en tu historial (aunque podrías seguir debiendo el dinero).
+* <b>Defenderte:</b> Si el aviso tiene errores (como un monto incorrecto) y el casero te demanda, no lo ignores; tendrás 5 días hábiles para responder en la corte.
+
+*Esto es información general, no asesoría legal. Si necesitas ayuda, contacta a una oficina local de Legal Aid en Florida.*</pre></div></div></section>
