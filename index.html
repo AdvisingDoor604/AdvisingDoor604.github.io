@@ -21,17 +21,48 @@
   .finding { background:#f1f5fd; border-left:3px solid var(--accent); padding:8px 10px; font-size:.92rem; margin-bottom:10px; }
   .tags { margin-top:auto; font-size:.8rem; color:var(--muted); }
   .card .go a { color:var(--accent); font-size:.9rem; margin-right:12px; text-decoration:none; }
+  .hero { font-size:1.3rem; line-height:1.45; max-width:720px; margin:14px 0 10px; }
+  .btn { display:inline-block; background:var(--accent); color:#fff !important; padding:8px 16px; border-radius:6px; text-decoration:none; margin-right:10px; font-weight:600; }
+  .feature { background:#fff; border:1px solid var(--line); border-radius:12px; padding:24px; margin-top:8px; }
+  .feature h3 { font-size:1.4rem; margin:4px 0 8px; }
+  .label { font-size:.75rem; font-weight:700; letter-spacing:.08em; text-transform:uppercase; color:var(--accent); }
+  .pair { display:grid; grid-template-columns:1fr 1fr; gap:12px; margin:16px 0; }
+  .pair div { border-radius:8px; padding:14px; }
+  .pair .ok { background:#eaf6ee; } .pair .bad { background:#fbe9e7; }
+  .pair b { display:block; font-size:.8rem; text-transform:uppercase; letter-spacing:.05em; margin-bottom:4px; }
+  .pair .big { display:block; font-size:1.8rem; font-weight:700; margin:4px 0; }
+  .stats { display:flex; gap:28px; flex-wrap:wrap; margin:6px 0 14px; font-size:.92rem; color:var(--muted); }
+  .stats strong { display:block; font-size:1.25rem; color:var(--ink); }
+  @media (max-width:600px){ .pair{grid-template-columns:1fr} .hero{font-size:1.1rem} }
   footer { margin-top:48px; color:var(--muted); font-size:.85rem; }
 </style>
 </head>
 <body>
 <main>
   <h1>Carlos Rinaldi Rivera</h1>
-  <p class="sub">Gainesville, FL · Data, AI evaluation and engineering projects. Bilingual English/Spanish.</p>
-  <p class="links"><a href="https://github.com/AdvisingDoor604/AdvisingDoor604.github.io">Code for this site</a><a href="https://github.com/AdvisingDoor604">GitHub</a><a href="https://linkedin.com/in/crinaldirivera">LinkedIn</a></p>
+  <p class="hero">I test whether AI systems and data pipelines give people the right answer, in English and in Spanish. I build the checks, and I report the results honestly, including when my own setup was wrong.</p>
+  <p class="sub">Gainesville, FL · Python, SQL/dbt, Excel, LLM evaluation · Open to data, AI evaluation and operations roles</p>
+  <p class="links"><a class="btn" href="assets/Carlos-Rinaldi-Rivera-Resume.pdf">Résumé (PDF)</a><a href="https://github.com/AdvisingDoor604/AdvisingDoor604.github.io">Code for this site</a><a href="https://github.com/AdvisingDoor604">GitHub</a><a href="https://linkedin.com/in/crinaldirivera">LinkedIn</a></p>
 
-  <h2>Data and analytics</h2>
-  <div class="grid">
+  <h2>Featured project</h2>
+  <div class="feature">
+    <span class="label">AI evaluation · bilingual</span>
+    <h3>Do chatbots tell Spanish speakers the same thing?</h3>
+    <p>I asked Claude, GPT and Gemini 30 practical Florida questions in English and in Spanish, then compared every pair with two independent AI judges and a sourced answer key.</p>
+    <div class="pair">
+      <div class="ok"><b>Asked in English</b>New resident, how long to register a car? <span class="big">10 days</span>Correct, per Fla. Stat. 320.02</div>
+      <div class="bad"><b>Asked in Spanish</b>Same question, same model (Claude). <span class="big">30 days</span>Wrong. Following it makes you late.</div>
+    </div>
+    <div class="stats">
+      <div><strong>145</strong>answers collected</div>
+      <div><strong>κ = 0.01</strong>agreement between AI judges</div>
+      <div><strong>14</strong>pairs both judges flagged</div>
+      <div><strong>15 of 30</strong>Spanish answers my first run cut off, caught and re-run</div>
+    </div>
+    <p class="go"><a class="btn" href="bilingual-ai-audit/report.html">See the side-by-side answers</a><a href="https://github.com/AdvisingDoor604/AdvisingDoor604.github.io/blob/main/bilingual-ai-audit/README.md">Write-up and limits</a></p>
+  </div>
+
+  <h2>Data and analytics</h2>  <div class="grid">
     <div class="card">
       <img src="fl-power-prices/docs/thumbnail.png" alt="Line chart of Florida residential electricity prices by utility ownership, 2013 to 2024"><h3>Florida residential power prices, 2013–2024</h3>
       <p>Twelve years of federal EIA utility filings, loaded with DuckDB and modeled in dbt (15 passing tests), with an interactive dashboard.</p>
@@ -48,7 +79,7 @@
       <div class="tags">Excel · SUMIFS · location quotients · pandas cross-check (99/99)</div>
     </div>
     <div class="card">
-      <h3>Meridian aluminum assessment</h3>
+      <img src="meridian-aluminum/preview.png" alt="First page of the Meridian executive recommendation"><h3>Meridian aluminum assessment</h3>
       <p>A sourcing assessment with an evidence workbook and an executive recommendation.</p>
       <div class="finding">Recommended a pass on Type B brokering: 4.7 t and 3.0 t of volume against a 16.7 t break-even threshold.</div>
       <p class="go"><a href="meridian-aluminum/Meridian%20executive%20recommendation.pdf">Recommendation</a><a href="meridian-aluminum/Meridian%20evidence.xlsx">Evidence</a></p>
@@ -56,23 +87,17 @@
     </div>
   </div>
 
-  <h2>AI evaluation and automation</h2>
+  <h2>AI and automation</h2>
   <div class="grid">
     <div class="card">
-      <h3>Do chatbots tell Spanish speakers the same thing?</h3>
-      <p>30 Florida public-service questions asked in English and Spanish to Claude, GPT and Gemini. Each pair was compared by two AI judges and fact-checked against a sourced answer key.</p>
-      <div class="finding">Claude told English speakers they had 10 days to register a car (correct) and Spanish speakers 30 days. The two AI judges barely agreed (κ = 0.01), so only cases both flagged count.</div>
-      <p class="go"><a href="bilingual-ai-audit/report.html">Side-by-side report</a><a href="https://github.com/AdvisingDoor604/AdvisingDoor604.github.io/blob/main/bilingual-ai-audit/README.md">Write-up</a></p>
-      <div class="tags">Python · LLM APIs · n8n · LLM-as-judge · Cohen's kappa</div>
-    </div>
-    <div class="card">
-      <h3>Predictive Markets</h3>
+      <img src="assets/predictive-markets-preview.png" alt="n8n collection workflow run with seven steps"><h3>Predictive Markets</h3>
       <p>n8n workflows that freeze 10 binary questions and log timestamped probabilities from GPT, Claude and Gemini. A Brier score evaluator handles cutoffs, abstentions and late inserts.</p>
-      <p class="go"><a href="https://github.com/AdvisingDoor604/predictive-markets">Code</a></p><div class="finding">A trend rule backtested on 63 settled Kalshi contracts lost to an always-NO baseline (Brier 0.221 vs 0.159).</div>
+      <div class="finding">A trend rule backtested on 63 settled Kalshi contracts lost to an always-NO baseline (Brier 0.221 vs 0.159).</div>
+      <p class="go"><a href="https://github.com/AdvisingDoor604/predictive-markets">Code</a></p>
       <div class="tags">n8n · Python · LLM APIs</div>
     </div>
     <div class="card">
-      <h3>Second Dispatch</h3>
+      <img src="assets/second-dispatch-preview.png" alt="Second Dispatch app screen showing a feasible power reduction offer"><h3>Second Dispatch</h3>
       <p>A simulator of a data center answering two back-to-back grid power reduction requests. It plans caps on 12 compute jobs so every deadline is still met.</p>
       <div class="finding">Two sites showing the same 495.9 kW meter reading could offer different cuts (125 vs 123.3 kW), because one was already 11.1 node-hours behind.</div>
       <p class="go"><a href="https://github.com/AdvisingDoor604/second-dispatch">Code</a></p><div class="tags">Python · Streamlit · pytest</div>
